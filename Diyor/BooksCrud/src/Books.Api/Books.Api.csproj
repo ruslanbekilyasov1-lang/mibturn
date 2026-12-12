@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <!-- Loyiha .NET 9 uchun. RollForward: kompyuterda faqat .NET 10 bo'lsa ham ishlaydi -->
+    <TargetFramework>net9.0</TargetFramework>
+    <RollForward>Major</RollForward>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Swagger (JSON hujjat + /swagger sahifasi) -->
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="7.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Books.json fayli loyiha ichida turadi -->
+    <Content Update="Data\Books.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
